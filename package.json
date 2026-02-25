@@ -1,0 +1,8 @@
+{
+  "name": "oppa-netflix",
+  "version": "1.0.0",
+  "description": "Netflix-style movie listing with TMDB API",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
